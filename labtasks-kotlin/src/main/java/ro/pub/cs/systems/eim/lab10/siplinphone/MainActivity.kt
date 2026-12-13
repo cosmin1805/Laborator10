@@ -16,7 +16,7 @@ class MainActivity: AppCompatActivity() {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.main_activity)
         val factory = Factory.instance()
-        val core = factory.createCore(null, null, this)
+        core = factory.createCore(null, null, this)
 
         val status = findViewById<TextView>(R.id.registration_status)
         status.text = "linphone lib version: " + core.version
